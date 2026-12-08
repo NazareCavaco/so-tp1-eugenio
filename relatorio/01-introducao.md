@@ -1,0 +1,7 @@
+## 1. Introdução
+
+O Eugénio é um sistema de comunicação aumentativa e alternativa (CAA) que apoia a escrita com recursos como a predição de palavras e de frases. A expansão de abreviaturas permite representar uma palavra completa através de uma sequência curta de caracteres. Luís Garcia e Luís Oliveira estudaram a aplicação desta estratégia ao português europeu, comparando abreviaturas geradas por contração e por truncagem. [Página oficial do Eugénio](https://labsi2.ipbeja.pt/eugenio/) · [Estudo de Garcia e Oliveira](https://comum.rcaap.pt/bitstreams/d99c8767-da16-4664-b727-8cbef270a96e/download).
+
+Neste trabalho de Sistemas Operativos, desenvolvi scripts em Bash, num ambiente Ubuntu, para gerar três dicionários de abreviaturas. A palavra «Portugal» ilustra as diferenças entre eles. A contração conserva as consoantes (`Prtgl`), a truncagem conserva o prefixo mais curto que identifica a palavra no vocabulário de treino (`Portuga`) e o terceiro método substitui as letras intermédias pela sua contagem (`P6l`).
+
+O objetivo foi medir quantos caracteres cada método permite poupar e discutir qual recomendaria para o Eugénio. Para isso, simulei a escrita dos mesmos parágrafos de teste com cada dicionário, contei as ocorrências substituídas e comparei o comprimento dos textos resultantes. Usei também exemplos concretos para discutir que pistas cada abreviatura oferece para reconhecer a palavra original.
